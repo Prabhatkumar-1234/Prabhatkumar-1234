@@ -1,10 +1,10 @@
-# Hi, I'm Prabhat Kumar 👋
+# 👋 Hi, I'm Prabhat Kumar
 
-### 🎓 B.Tech AIML Student | Aspiring AI/ML Engineer | Software Developer
+### 🎓 B.Tech Artificial Intelligence & Machine Learning Student | Aspiring AI/ML Engineer
 
-I'm a passionate Artificial Intelligence and Machine Learning student at **Dev Bhoomi Uttarakhand University**, interested in building intelligent applications and solving real-world problems through technology.
+Welcome to my GitHub profile! I'm an enthusiastic AIML student passionate about Artificial Intelligence, Machine Learning, Deep Learning, and Software Development.
 
-I enjoy learning new technologies, developing projects, and exploring Machine Learning, Deep Learning, and Software Development.
+I enjoy building practical projects, exploring new technologies, and continuously improving my programming and problem-solving skills.
 
 ---
 
@@ -23,8 +23,8 @@ I enjoy learning new technologies, developing projects, and exploring Machine Le
 - 🎓 Currently pursuing B.Tech in Artificial Intelligence & Machine Learning.
 - 💻 Interested in AI, Machine Learning, and Software Development.
 - 🧠 Exploring Deep Learning, NLP, and Generative AI.
-- 🔭 Working on Sentiment Analysis using LSTM.
-- 🌱 Continuously learning and improving my technical skills.
+- 🔭 Building real-world AI/ML projects.
+- 🌱 Learning new technologies and improving my technical skills.
 - 🎯 Aspiring to become an AI/ML Engineer.
 
 ---
@@ -36,12 +36,13 @@ I enjoy learning new technologies, developing projects, and exploring Machine Le
 - C
 - C++
 
-**AI / Machine Learning**
+**AI & Machine Learning**
 - Machine Learning
 - Deep Learning
 - Natural Language Processing (NLP)
 - LSTM
-- TensorFlow / Keras
+- TensorFlow
+- Keras
 
 **Tools & Technologies**
 - Git & GitHub
@@ -52,13 +53,17 @@ I enjoy learning new technologies, developing projects, and exploring Machine Le
 
 ---
 
-## 📌 Featured Projects
+## 💻 Featured Project
 
-### Sentiment Analysis Using LSTM
+### 1. Sentiment Analysis of Social Media Posts Using LSTM
 
-A Deep Learning-based project that classifies text into Positive or Negative sentiments using NLP and LSTM.
+An AI-powered sentiment analysis application that uses Natural Language Processing and LSTM Deep Learning to classify text into Positive or Negative sentiments.
 
-🔗 [View Project](https://github.com/Prabhatkumar-1234/Sentiment-Analysis-Using-LSTM)
+**Technologies:** Python, TensorFlow, Keras, NLP, LSTM, Streamlit
+
+🚀 **[CLICK HERE TO VIEW LIVE DEMO](https://sentiment-analysis-using-lstm-1.onrender.com)**
+
+💻 [View Source Code on GitHub](https://github.com/Prabhatkumar-1234/Sentiment-Analysis-Using-LSTM)
 
 ---
 
@@ -67,7 +72,17 @@ A Deep Learning-based project that classifies text into Positive or Negative sen
 - Generative AI
 - Advanced Machine Learning
 - Data Structures & Algorithms
+- Deep Learning
 - Software Development
+
+---
+
+## 🎯 Career Interests
+
+- Artificial Intelligence Engineer
+- Machine Learning Engineer
+- AI/ML Developer
+- Software Developer
 
 ---
 
@@ -78,6 +93,10 @@ A Deep Learning-based project that classifies text into Positive or Negative sen
 
 ---
 
-### 💡 "Learning every day, building step by step, and growing with technology."
+## 💡 My Philosophy
 
-⭐ Thanks for visiting my profile!
+"Learn continuously, build consistently, and turn ideas into reality."
+
+---
+
+⭐ Thank you for visiting my profile! Feel free to explore my repositories and projects.
